@@ -1,0 +1,10 @@
+streamlit>=1.24.0
+spacy>=3.5.0
+scikit-learn>=1.2.0
+pdfminer.six>=20221105
+python-magic-bin; platform_system == "Windows"
+python-magic; platform_system != "Windows"
+pandas
+matplotlib
+plotly
+tqdm

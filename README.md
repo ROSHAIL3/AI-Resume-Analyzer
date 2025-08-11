@@ -28,7 +28,7 @@ Analyze your resume against a job description using AI-powered keyword extractio
 1. **Clone or download this repository**
 
 ```
-git clone https://github.com/ROSHAIL3/ai-resume-analyzer.git
+git clone https://github.com/ROSHAIL3/AI-Resume-Analyzer.git
 cd ai-resume-analyzer
 ````
 
